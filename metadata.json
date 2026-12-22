@@ -1,0 +1,6 @@
+{
+  "name": "VKTECH-QuizLab",
+  "description": "Trình tạo phiếu học tập, bài kiểm tra thông minh và tổng kết điểm lớp dành cho giảng viên trường Cao đẳng, Trung cấp nghề.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
